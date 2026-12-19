@@ -1,0 +1,5 @@
+*.sqlite
+*.sqlite-*
+/*.png
+/browser-check.cjs
+/catalog-import.ts

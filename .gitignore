@@ -1,0 +1,12 @@
+/outputs/
+/*.xlsx
+/*.xlsx.inspect.ndjson
+/*.png
+/*.mjs
+/*.py
+/*.json
+/hh-price.pdf
+/hhprice.txt
+node_modules/
+.env
+.env.*

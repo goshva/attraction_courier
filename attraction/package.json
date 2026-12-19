@@ -1,0 +1,9 @@
+{
+  "name": "attraction",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch server.ts --dev",
+    "start": "bun server.ts",
+    "test": "bun test"
+  }
+}
