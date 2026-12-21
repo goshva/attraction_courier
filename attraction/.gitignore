@@ -3,3 +3,5 @@
 /*.png
 /browser-check.cjs
 /catalog-import.ts
+/windows/build/
+/setup.exe
